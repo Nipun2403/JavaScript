@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 10</title>
+  <link rel="stylesheet" href="task10.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="logo">Task 10 Store</div>
+    <div class="search-filter">
+      <select id="categoryFilter">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="wearables">Wearables</option>
+        <option value="audio">Audio</option>
+      </select>
+      <input type="text" id="searchInput" placeholder="Search products...">
+    </div>
+    <button id="cartToggleBtn" class="cart-toggle">
+      🛒 Cart (<span id="cartCount">0</span>)
+    </button>
+  </header>
+
+  <main class="container">
+    <div id="errorContainer" class="error-hidden"></div>
+
+    <div id="productGrid" class="product-grid">
+    </div>
+  </main>
+
+  <aside id="cartSidebar" class="cart-sidebar">
+    <div class="cart-header">
+      <h2>Your Cart</h2>
+      <button id="closeCartBtn" class="close-btn">&times;</button>
+    </div>
+
+    <div id="cartItems" class="cart-items">
+    </div>
+
+    <div class="cart-footer">
+      <div class="summary-line"><span>Subtotal:</span> <span id="subtotalPrice">₹0.00</span></div>
+      <div class="summary-line"><span>GST (18%):</span> <span id="taxPrice">₹0.00</span></div>
+      <div class="summary-line total"><span>Total:</span> <span id="totalPrice">₹0.00</span></div>
+      <button class="checkout-btn" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <div id="overlay" class="overlay"></div>
+
+  <script type="module" src="task10-main.js"></script>
+</body>
+
+</html>

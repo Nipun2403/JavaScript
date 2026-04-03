@@ -1,0 +1,81 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  width: 100%;
+  max-width: 450px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  margin: 0 0 5px 0;
+  color: #333;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 0.9rem;
+}
+
+.sortable-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  cursor: grab;
+  transition:
+    box-shadow 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.item:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  background-color: #fafafa;
+}
+
+/* Grab icon */
+.drag-handle {
+  color: #bbb;
+  margin-right: 15px;
+  font-size: 1.2rem;
+  cursor: grab;
+}
+
+.text {
+  font-weight: 500;
+  color: #444;
+}
+
+/* --- DRAG AND DROP STATES --- */
+
+/* actively holding an item */
+.item:active {
+  cursor: grabbing;
+}
+
+/*element currently being dragged */
+.item.dragging {
+  opacity: 0.5;
+  background-color: #e3f2fd;
+  border: 2px dashed #2196f3;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 5</title>
+  <link rel="stylesheet" href="task5.css">
+</head>
+
+<body>
+
+  <div class="app-container">
+    <h1 class="app-title">Task 5: Dynamic Quiz Application</h1>
+    <div id="quiz-screen">
+      <div class="progress-text" id="progressText">Question 1 of 4</div>
+      <div class="progress-bar-container">
+        <div class="progress-bar-fill" id="progressBar"></div>
+      </div>
+
+      <h2 id="questionText">Question goes here...</h2>
+
+      <div id="optionsContainer" class="options-container"></div>
+
+      <div id="feedback" class="feedback hidden"></div>
+
+      <button id="nextBtn" class="btn hidden">Next Question</button>
+    </div>
+
+    <div id="result-screen" class="hidden text-center">
+      <h2>Quiz Complete!</h2>
+      <div class="score-display">
+        <span id="scoreText">0</span> / <span id="totalText">0</span>
+      </div>
+      <p id="scoreMessage">Great job!</p>
+      <button id="restartBtn" class="btn">Retake Quiz</button>
+    </div>
+  </div>
+
+  <script src="task5.js"></script>
+</body>
+
+</html>
